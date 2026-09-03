@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_trek_structure_optimizer",
+  "version": "${version}",
+  "name": "PlainCraft Trek Structure Optimizer",
+  "description": "Optimizes Trek structure starts and normalizes the farm island height for extended-height worlds.",
+  "authors": ["Plain Craft"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "local.plaincraft.trekoptimizer.PlainCraftTrekStructureOptimizer"
+    ]
+  },
+  "mixins": [
+    "plaincraft_trek_structure_optimizer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "mr_trek": "*"
+  }
+}
